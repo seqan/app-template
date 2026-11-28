@@ -43,7 +43,7 @@ CPMDeclarePackage (seqan3
 )
 
 # fmindex
-set (FMINDEX_VERSION 7a5bdf8bd97d8c357c37d0c1dd2017b3cd632466 CACHE STRING "")
+set (FMINDEX_VERSION 2222ae920c4482e6b9be4b7a0489b924a8a69d26 CACHE STRING "")
 CPMDeclarePackage (fmindex
                    NAME fmindex
                    GIT_TAG ${FMINDEX_VERSION} # main
