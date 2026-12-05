@@ -8,7 +8,7 @@
 # cmake-format: off
 
 # hibf
-set (HIBF_VERSION 6495def6ce6d1aeb717208130b416128ecea7688 CACHE STRING "")
+set (HIBF_VERSION 509a8927fe382f21cdb5e37d4fc8da743ae583da CACHE STRING "")
 CPMDeclarePackage (hibf
                    NAME hibf
                    GIT_TAG ${HIBF_VERSION} # main
